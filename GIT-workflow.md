@@ -18,8 +18,8 @@ The shared repository is based on github, a location in the "cloud" that we all 
 
 The git commands to retrieve the Propforth6 repository from git hub 
 [code]
-git clone https://github.com/PropForth6/PropForth6.git
-cd PropForth6/
+`git clone https://github.com/PropForth6/PropForth6.git`
+`cd PropForth6/`
 [/code]
 
 # make changes to the common repository
