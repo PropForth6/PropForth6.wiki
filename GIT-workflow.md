@@ -2,27 +2,32 @@ This is a description of a workflow for git that the propforth team will try for
 
 This workflow is for anyone that wishes to 
  * reproduce the identical results that the team produces;
- * send and recieve changes in an organized manner;
+ * send and receive changes in an organized manner;
  * contribute code, results, or other input to the project
 
 The work flow involves:
  * obtaining the common repository
  * making changes to the common repository
- * recivieing changes from other contributors
+ * receiving changes from other contributors
  * sending up changes to the repository
 
 The git source code management tool is used to share the distributed repository.
 The shared repository is based on github, a location in the "cloud" that we all can see. 
 
-The git commands to recieve the Propforth6 repository from git hub 
+# obtain the common repository
+
+The git commands to retrieve the Propforth6 repository from git hub 
 [code]
 git clone https://github.com/PropForth6/PropForth6.git
 cd PropForth6/
 [/code]
 
+# make changes to the common repository
 
-The git commands to switch to the dev branch (MATER branch will be empty until the first release)
-[dsiplay current branches]
+## make your own branch for your task
+
+The git commands to switch to the dev branch (MASTER branch will be empty until the first release)
+[display current branches]
 [code]
 git branch
 [/code]
@@ -44,6 +49,7 @@ git branch YYYYMMDD_topic
 [/code]
 (example git branch 20151231_braino_fix_readme)
 
+# receive changes from other contributors
 
 Once your branch is created, you can check for changes, make your own changes, and share yor changes
 
@@ -62,6 +68,7 @@ git fetch
 git pull --all
 [/code]
 
+# save your changes in your local branch
 
 The git commands to add your local text (source code) files to your branch
 [code]
@@ -75,6 +82,8 @@ git add .
 [code]
 git status
 [/code]
+
+# send up changes to the repository
 
 The git commands to share your files with the team
 [Push the changed you committed to your branch up to github so the rest of the team can see it]
