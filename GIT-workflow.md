@@ -19,6 +19,7 @@ The shared repository is based on github, a location in the "cloud" that we all 
 The git commands to retrieve the Propforth6 repository from git hub 
 
 `git clone https://github.com/PropForth6/PropForth6.git`
+
 `cd PropForth6/`
 
 # make changes to the common repository
@@ -27,25 +28,22 @@ The git commands to retrieve the Propforth6 repository from git hub
 
 The git commands to switch to the dev branch (MASTER branch will be empty until the first release)
 [display current branches]
-[code]
-git branch
-[/code]
+
+`git branch`
+
 [display current branches with information]
-[code]
-git branch -v
-[/code]
+
+`git branch -v`
 
 [checkout the devbranch as your starting point]
-[code]
-git checkout dev
-[/code]
 
+`git checkout dev`
 
 The git commands to create your own branch (your work space)
 [create a new branch in the form YYYMMDD_topic]
-[code]
-git branch YYYYMMDD_topic 
-[/code]
+
+`git branch YYYYMMDD_topic `
+
 (example git branch 20151231_braino_fix_readme)
 
 # receive changes from other contributors
@@ -53,47 +51,42 @@ git branch YYYYMMDD_topic
 Once your branch is created, you can check for changes, make your own changes, and share yor changes
 
 The git commands to retrieve other folks input
-[code]
-git log
-[/code]
+
+`git log`
 
 [fetch the list of changes from the github repository]
-[code]
-git fetch 
-[/code]
+
+`git fetch `
 
 [pull the found changes to my machine]
-[code]
-git pull --all
-[/code]
+
+`git pull --all`
 
 # save your changes in your local branch
 
 The git commands to add your local text (source code) files to your branch
-[code]
-git status
-[/code]
+
+`git status`
+
 [add the file ad all others (to the staging area so it can be sent to the repository)]
-[code]
-git add .
-[/code]
+
+`git add .`
+
 [see that is is ready]
-[code]
-git status
-[/code]
+
+`git status`
 
 # send up changes to the repository
 
 The git commands to share your files with the team
 [Push the changed you committed to your branch up to github so the rest of the team can see it]
-[code]
-git push -u --all
-[/code]
+
+`git push -u --all`
+
 (this asks your github username and password)
 (you must be registered to push to github, ad your  username must be part of the team)
 
 [see that you are up to date]
-[code]
-git status
-[/code]
+
+`git status`
 
